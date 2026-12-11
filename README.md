@@ -17,6 +17,7 @@ Python 3, pandas, NumPy, Matplotlib, scikit-learn
 # File books_rating
 
 Recommendation System, Bayesian Rating
+<!--
 
 $$W = \frac{RV + CM}{V + M}$$
 
@@ -26,4 +27,4 @@ V — число голосов, отданных за фильм;
 M — минимальное количество голосов для включения в рейтинг;
 R — средняя оценка фильма (по десятибалльной шкале);
 C — средняя оценка среди всех фильмов.
-
+-->
