@@ -17,6 +17,7 @@ Python 3, pandas, NumPy, Matplotlib, scikit-learn
 # File books_rating
 
 Recommendation System, Bayesian Rating
+
 $$W = \frac{RV + CM}{V + M}$$
 
 где:
